@@ -1,0 +1,6 @@
+/vendor/
+/node_modules/
+.phpunit.result.cache
+/calmora-link-audit-*.zip
+/translations/*.mo
+/composer.lock
